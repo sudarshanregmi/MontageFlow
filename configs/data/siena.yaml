@@ -1,0 +1,5 @@
+data:
+  train: data/siena/train
+  test: data/siena/test
+train:
+  steps: 100000

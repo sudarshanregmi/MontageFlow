@@ -1,0 +1,5 @@
+data:
+  train: data/nmt/train
+  test: data/nmt/test
+train:
+  steps: 100000

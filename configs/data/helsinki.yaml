@@ -1,0 +1,5 @@
+data:
+  train: data/helsinki/train
+  test: data/helsinki/test
+train:
+  steps: 100000
